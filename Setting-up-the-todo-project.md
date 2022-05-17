@@ -1,1 +1,2 @@
-Welcome to the todo wiki!
+Steps for setting the todo project
+1.
